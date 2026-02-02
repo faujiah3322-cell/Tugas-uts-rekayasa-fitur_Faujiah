@@ -1,0 +1,29 @@
+
+1.Sentimen netral sangat dominan
+Mayoritas komentar masuk kategori netral (±90%). Ini menandakan pengguna lebih banyak menyampaikan informasi, pertanyaan, atau keluhan ringan, bukan pujian atau kritik ekstrem.
+
+2.Keluhan teknis aplikasi muncul berulang
+Kata-kata seperti “aplikasinya tidak bisa digunakan” dan “aplikasi lemot” menunjukkan masalah performa/stabilitas aplikasi adalah isu yang cukup konsisten, meski sering disampaikan dengan nada netral.
+
+3.Sentimen negatif rendah, tapi isunya krusial
+Jumlah komentar negatif sedikit, namun isinya berdampak tinggi, seperti:
+
+Ambulans lama datang
+
+Masalah layanan darurat
+Ini penting karena satu keluhan layanan darurat bisa berdampak besar pada kepercayaan publik.
+
+4.Komentar positif masih sangat minim
+Sentimen positif jumlahnya kecil, menandakan:
+
+Pengguna jarang memberi apresiasi spontan
+
+Atau pengalaman positif belum cukup kuat untuk mendorong pujian
+Ini peluang untuk meningkatkan user experience dan mendorong feedback positif.
+
+5.Rating rendah tidak selalu dibarengi emosi negatif
+Beberapa komentar dengan skor 1–3 tetap terklasifikasi netral. Artinya:
+
+Pengguna kecewa, tapi masih rasional dan solutif
+
+Cocok dijadikan sumber masukan perbaikan, bukan sekadar keluhan emosional
